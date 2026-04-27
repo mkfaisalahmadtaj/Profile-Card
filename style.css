@@ -1,0 +1,113 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 1.3rem;
+  font-family: "Figtree";
+
+  background-color: hsl(185, 75%, 39%);
+
+  background-image:
+    url(images/bg-pattern-top.svg), url(images/bg-pattern-bottom.svg);
+  background-repeat: no-repeat, no-repeat;
+  background-position:
+    -4rem -37rem,
+    89rem 44rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+}
+
+.content-box {
+  /* background-color: red; */
+  width: 15vw;
+  height: 34vh;
+
+  background-color: #fff;
+
+  border-radius: 1rem;
+  box-shadow: 0rem 2rem 2rem rgba(0, 0, 0, 0.125);
+}
+
+.BG-Box {
+  position: relative;
+}
+
+.BG-Box .bg {
+  width: 100%;
+  border: 2px solid none;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.BG-Box .bg-person {
+  width: 6rem;
+  height: 6rem;
+
+  position: absolute;
+  left: 50%;
+  top: 50%;
+
+  transform: translate(-50%, 30%);
+
+  border-radius: 50%;
+  border: 3px solid #fff;
+}
+
+.pro-content {
+  font-weight: 400;
+
+  text-align: center;
+  margin: 4rem 0 3rem 0;
+}
+
+.pro-content p {
+  font-size: 1.3rem;
+}
+
+h3 {
+  margin-bottom: 1rem;
+}
+
+.num {
+  display: inline-block;
+  padding-left: 0.5rem;
+}
+
+.span {
+  color: hsla(227, 10%, 46%, 0.63);
+}
+
+.followers {
+  /* background-color: green; */
+
+  font-weight: 700;
+  display: flex;
+  justify-content: space-around;
+  border-top: 2px solid hsla(227, 10%, 46%, 0.06);
+
+  text-align: center;
+
+  padding: 2rem;
+}
+
+.follow strong {
+  display: inline-block;
+  margin-bottom: 0.7rem;
+}
+
+footer {
+  font-size: 1.6rem;
+}
+footer a {
+  text-decoration: none;
+}
